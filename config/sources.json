@@ -1,0 +1,312 @@
+{
+  "news": {
+    "itemsPerCategory": 10,
+    "domesticTarget": 5,
+    "internationalTarget": 5,
+    "categories": [
+      {
+        "id": "finance",
+        "name": "财经",
+        "subtitle": "国内外宏观、资本市场与商业动态",
+        "feeds": [
+          {
+            "name": "36氪快讯",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://36kr.com/feed"
+          },
+          {
+            "name": "Google News 财经",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+          },
+          {
+            "name": "财联社/华尔街见闻",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://news.google.com/rss/search?q=%E8%B4%A2%E8%81%94%E7%A4%BE+OR+%E5%8D%8E%E5%B0%94%E8%A1%97%E8%A7%81%E9%97%BB+OR+A%E8%82%A1&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+          },
+          {
+            "name": "FT中文网",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://www.ftchinese.com/rss/feed"
+          },
+          {
+            "name": "CNBC Top Finance",
+            "region": "international",
+            "lang": "en",
+            "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+          },
+          {
+            "name": "CNBC Markets",
+            "region": "international",
+            "lang": "en",
+            "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839135"
+          },
+          {
+            "name": "MarketWatch Top",
+            "region": "international",
+            "lang": "en",
+            "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+          },
+          {
+            "name": "Google News Business",
+            "region": "international",
+            "lang": "en",
+            "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en"
+          }
+        ]
+      },
+      {
+        "id": "ai",
+        "name": "AI 前沿",
+        "subtitle": "大模型、芯片算力、AI 产品与行业突破",
+        "feeds": [
+          {
+            "name": "机器之心",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://www.jiqizhixin.com/rss"
+          },
+          {
+            "name": "量子位",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://www.qbitai.com/feed"
+          },
+          {
+            "name": "Google News 中文 AI",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://news.google.com/rss/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B+OR+OpenAI+OR+DeepSeek&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+          },
+          {
+            "name": "爱范儿",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://www.ifanr.com/feed"
+          },
+          {
+            "name": "TechCrunch AI",
+            "region": "international",
+            "lang": "en",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "name": "The Verge AI",
+            "region": "international",
+            "lang": "en",
+            "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+          },
+          {
+            "name": "Ars Technica AI",
+            "region": "international",
+            "lang": "en",
+            "url": "https://feeds.arstechnica.com/arstechnica/technology-lab"
+          },
+          {
+            "name": "MIT Tech Review",
+            "region": "international",
+            "lang": "en",
+            "url": "https://www.technologyreview.com/feed/"
+          },
+          {
+            "name": "OpenAI News",
+            "region": "international",
+            "lang": "en",
+            "url": "https://openai.com/news/rss.xml"
+          }
+        ]
+      },
+      {
+        "id": "society",
+        "name": "社会动态",
+        "subtitle": "国内外时政要闻、民生热点与全球事件",
+        "feeds": [
+          {
+            "name": "Google News 中国要闻",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://news.google.com/rss?hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+          },
+          {
+            "name": "BBC 中文",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"
+          },
+          {
+            "name": "联合早报",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://news.google.com/rss/search?q=site:zaobao.com.sg&hl=zh-CN&gl=SG&ceid=SG:zh-Hans"
+          },
+          {
+            "name": "纽约时报中文网",
+            "region": "domestic",
+            "lang": "zh",
+            "url": "https://cn.nytimes.com/rss/"
+          },
+          {
+            "name": "BBC World",
+            "region": "international",
+            "lang": "en",
+            "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+          },
+          {
+            "name": "NPR World",
+            "region": "international",
+            "lang": "en",
+            "url": "https://feeds.npr.org/1004/rss.xml"
+          },
+          {
+            "name": "The Guardian World",
+            "region": "international",
+            "lang": "en",
+            "url": "https://www.theguardian.com/world/rss"
+          },
+          {
+            "name": "Google News World",
+            "region": "international",
+            "lang": "en",
+            "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en"
+          }
+        ]
+      }
+    ]
+  },
+  "twitter": {
+    "maxTweetsPerAccount": 4,
+    "maxTotalTweets": 45,
+    "nitterInstances": [
+      "https://xcancel.com",
+      "https://nitter.poast.org",
+      "https://nitter.privacyredirect.com",
+      "https://nitter.net"
+    ],
+    "accounts": [
+      {
+        "handle": "realDonaldTrump",
+        "name": "特朗普",
+        "displayName": "Donald J. Trump",
+        "group": "trump",
+        "groupLabel": "特朗普",
+        "bio": "美国总统 / 政治与关税政策风向标",
+        "accent": "#ef4444",
+        "searchKeywords": "\"Donald Trump\" OR \"Trump\" (X OR tweet OR Truth Social OR statement)"
+      },
+      {
+        "handle": "elonmusk",
+        "name": "马斯克",
+        "displayName": "Elon Musk",
+        "group": "musk",
+        "groupLabel": "马斯克",
+        "bio": "Tesla / SpaceX / xAI / X",
+        "accent": "#3b82f6",
+        "searchKeywords": "\"Elon Musk\" (X OR Grok OR Tesla OR SpaceX OR xAI)"
+      },
+      {
+        "handle": "sama",
+        "name": "Sam Altman",
+        "displayName": "Sam Altman",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "OpenAI CEO",
+        "accent": "#10b981",
+        "searchKeywords": "\"Sam Altman\" OpenAI"
+      },
+      {
+        "handle": "karpathy",
+        "name": "Andrej Karpathy",
+        "displayName": "Andrej Karpathy",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "Eureka Labs 创始人 · 前 OpenAI/Tesla AI 总监",
+        "accent": "#8b5cf6",
+        "searchKeywords": "\"Andrej Karpathy\" AI"
+      },
+      {
+        "handle": "ylecun",
+        "name": "Yann LeCun",
+        "displayName": "Yann LeCun",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "图灵奖得主 · 深度学习先驱",
+        "accent": "#06b6d4",
+        "searchKeywords": "\"Yann LeCun\" AI"
+      },
+      {
+        "handle": "DrJimFan",
+        "name": "Jim Fan",
+        "displayName": "Jim Fan",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "NVIDIA 具身智能与 AI 科学家",
+        "accent": "#84cc16",
+        "searchKeywords": "\"Jim Fan\" NVIDIA AI"
+      },
+      {
+        "handle": "demishassabis",
+        "name": "Demis Hassabis",
+        "displayName": "Demis Hassabis",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "Google DeepMind CEO · 诺贝尔奖得主",
+        "accent": "#f59e0b",
+        "searchKeywords": "\"Demis Hassabis\" DeepMind OR Gemini"
+      },
+      {
+        "handle": "OpenAI",
+        "name": "OpenAI",
+        "displayName": "OpenAI",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "OpenAI 官方账号",
+        "accent": "#10b981",
+        "searchKeywords": "OpenAI announces OR launches OR release"
+      },
+      {
+        "handle": "AnthropicAI",
+        "name": "Anthropic",
+        "displayName": "Anthropic",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "Claude 大模型官方账号",
+        "accent": "#d97706",
+        "searchKeywords": "Anthropic Claude release OR update"
+      },
+      {
+        "handle": "GoogleDeepMind",
+        "name": "Google DeepMind",
+        "displayName": "Google DeepMind",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "Gemini / AlphaFold 官方账号",
+        "accent": "#2563eb",
+        "searchKeywords": "\"Google DeepMind\" Gemini OR AI"
+      },
+      {
+        "handle": "rowancheung",
+        "name": "Rowan Cheung",
+        "displayName": "Rowan Cheung",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "The Rundown AI 创始人 · 每日 AI 速递",
+        "accent": "#ec4899",
+        "searchKeywords": "\"Rowan Cheung\" AI"
+      },
+      {
+        "handle": "dotey",
+        "name": "宝玉",
+        "displayName": "宝玉 (@dotey)",
+        "group": "ai",
+        "groupLabel": "AI 主流博主",
+        "bio": "中文 AI 圈顶流译者与趋势观察者",
+        "accent": "#f97316",
+        "searchKeywords": "site:x.com/dotey OR \"dotey\" AI"
+      }
+    ]
+  }
+}

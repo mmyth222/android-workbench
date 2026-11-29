@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#080c14" id="theme-color-meta" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="情报工作台" />
+  <title>个人情报工作台</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Pull to refresh indicator -->
+    <div id="ptr-indicator" class="ptr-indicator" aria-hidden="true">
+      <span class="ptr-spinner"></span>
+      <span class="ptr-text">下拉刷新数据</span>
+    </div>
+
+    <!-- Top App Bar -->
+    <header class="top-bar">
+      <div class="top-bar-left">
+        <div class="brand-row">
+          <span class="live-dot" id="global-live-dot"></span>
+          <h1 id="header-title" class="header-title">个人工作台</h1>
+        </div>
+        <p id="header-subtitle" class="header-subtitle">加载同步状态中...</p>
+      </div>
+      <div class="top-bar-actions">
+        <button id="btn-install-top" class="icon-btn accent-pill hidden" title="安装到安卓桌面" aria-label="安装 App">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+          </svg>
+          <span>安装</span>
+        </button>
+        <button id="btn-refresh" class="icon-btn" title="刷新最新数据" aria-label="刷新">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/>
+          </svg>
+        </button>
+        <button id="btn-theme" class="icon-btn" title="切换深浅主题" aria-label="切换主题">
+          <svg id="icon-sun" class="hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/>
+          </svg>
+          <svg id="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content Views -->
+    <main class="main-content" id="main-content">
+      <!-- VIEW 1: HOME (4-Quadrant Workbench) -->
+      <section id="view-home" class="view active" aria-label="工作台首页">
+        <!-- Optional PWA install tip banner when running inside browser -->
+        <div id="install-banner" class="install-banner hidden">
+          <div class="install-banner-text">
+            <strong>添加到安卓桌面</strong>
+            <span>全屏 App 体验 · 一键直达 4 大板块</span>
+          </div>
+          <div class="install-banner-actions">
+            <button id="btn-banner-install" class="btn-sm-primary">安装指引</button>
+            <button id="btn-banner-close" class="btn-sm-ghost" aria-label="关闭">✕</button>
+          </div>
+        </div>
+
+        <div class="section-label-row">
+          <span class="section-label">工作台板块 · 4 Modules</span>
+          <span class="section-clock" id="home-clock">--:--</span>
+        </div>
+
+        <!-- 2x2 Workbench Grid -->
+        <div class="workbench-grid">
+          <!-- Module 1: News -->
+          <button class="module-tile tile-news" data-nav="news" type="button">
+            <div class="tile-top">
+              <div class="tile-icon tile-icon-news">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/>
+                  <path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/>
+                </svg>
+              </div>
+              <span class="tile-badge badge-news" id="home-news-badge">早午报</span>
+            </div>
+            <div class="tile-body">
+              <h2 class="tile-title">新闻资讯</h2>
+              <p class="tile-desc">财经 · AI · 社会 各10条</p>
+            </div>
+            <div class="tile-footer">
+              <span class="tile-meta" id="home-news-meta">读取中...</span>
+              <span class="tile-arrow">→</span>
+            </div>
+          </button>
+
+          <!-- Module 2: Twitter -->
+          <button class="module-tile tile-twitter" data-nav="twitter" type="button">
+            <div class="tile-top">
+              <div class="tile-icon tile-icon-twitter">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </div>
+              <span class="tile-badge badge-twitter" id="home-twitter-badge">每小时</span>
+            </div>
+            <div class="tile-body">
+              <h2 class="tile-title">推特雷达</h2>
+              <p class="tile-desc">特朗普 · 马斯克 · AI博主</p>
+            </div>
+            <div class="tile-footer">
+              <span class="tile-meta" id="home-twitter-meta">读取中...</span>
+              <span class="tile-arrow">→</span>
+            </div>
+          </button>
+
+          <!-- Module 3: Reserved Slot -->
+          <button class="module-tile tile-empty" data-slot="3" type="button">
+            <div class="tile-top">
+              <div class="tile-icon tile-icon-empty">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+              </div>
+              <span class="tile-badge badge-empty">预留 03</span>
+            </div>
+            <div class="tile-body">
+              <h2 class="tile-title" id="slot-3-title">板块三</h2>
+              <p class="tile-desc" id="slot-3-desc">暂空 · 随时可扩展</p>
+            </div>
+            <div class="tile-footer">
+              <span class="tile-meta">点击备注规划</span>
+              <span class="tile-arrow">+</span>
+            </div>
+          </button>
+
+          <!-- Module 4: Reserved Slot -->
+          <button class="module-tile tile-empty" data-slot="4" type="button">
+            <div class="tile-top">
+              <div class="tile-icon tile-icon-empty">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+              </div>
+              <span class="tile-badge badge-empty">预留 04</span>
+            </div>
+            <div class="tile-body">
+              <h2 class="tile-title" id="slot-4-title">板块四</h2>
+              <p class="tile-desc" id="slot-4-desc">暂空 · 随时可扩展</p>
+            </div>
+            <div class="tile-footer">
+              <span class="tile-meta">点击备注规划</span>
+              <span class="tile-arrow">+</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Quick Briefing: News Preview -->
+        <div class="briefing-card">
+          <div class="briefing-header">
+            <div class="briefing-title-group">
+              <span class="briefing-dot dot-news"></span>
+              <h3>今日焦点速览</h3>
+            </div>
+            <button class="link-btn" data-nav="news" type="button">全部 30 条 →</button>
+          </div>
+          <div id="home-news-preview" class="briefing-list">
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line"></div>
+          </div>
+        </div>
+
+        <!-- Quick Briefing: Twitter Preview -->
+        <div class="briefing-card">
+          <div class="briefing-header">
+            <div class="briefing-title-group">
+              <span class="briefing-dot dot-twitter"></span>
+              <h3>推特最新动态</h3>
+            </div>
+            <button class="link-btn" data-nav="twitter" type="button">全部动态 →</button>
+          </div>
+          <div id="home-twitter-preview" class="briefing-list">
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: NEWS -->
+      <section id="view-news" class="view" aria-label="新闻资讯">
+        <div class="sticky-controls">
+          <div class="segmented-tabs segmented-tabs-4" role="tablist" aria-label="新闻分类">
+            <button class="seg-tab active" data-news-cat="finance" role="tab">
+              财经 <span class="tab-count" id="count-finance">10</span>
+            </button>
+            <button class="seg-tab" data-news-cat="ai" role="tab">
+              AI <span class="tab-count" id="count-ai">10</span>
+            </button>
+            <button class="seg-tab" data-news-cat="society" role="tab">
+              社会 <span class="tab-count" id="count-society">10</span>
+            </button>
+            <button class="seg-tab seg-tab-archive" data-news-cat="archive" role="tab">
+              ★ 留档 <span class="tab-count" id="count-archive">0</span>
+            </button>
+          </div>
+
+          <div class="subfilter-row" id="news-region-bar">
+            <div class="pill-group">
+              <button class="filter-pill active" data-news-region="all" type="button">全部</button>
+              <button class="filter-pill" data-news-region="domestic" type="button">国内</button>
+              <button class="filter-pill" data-news-region="international" type="button">国际</button>
+            </div>
+            <span class="sync-stamp" id="news-sync-stamp">--</span>
+          </div>
+
+          <div id="news-archive-bar" class="archive-toolbar hidden">
+            <div class="archive-search-row">
+              <input id="archive-search" class="archive-search-input" type="search" placeholder="搜索留档标题、标签或备注..." />
+              <button id="btn-archive-export-md" class="mini-toolbar-btn" type="button" title="导出 Markdown">导出 MD</button>
+              <button id="btn-archive-copy-md" class="mini-toolbar-btn" type="button" title="复制 Markdown">复制</button>
+            </div>
+            <div class="pill-group scrollable-pills archive-filter-pills" id="archive-filters">
+              <button class="filter-pill active" data-archive-filter="all" type="button">全部</button>
+              <button class="filter-pill" data-archive-filter="tag:重点" type="button">★ 重点</button>
+              <button class="filter-pill" data-archive-filter="tag:研判" type="button">研判</button>
+              <button class="filter-pill" data-archive-filter="tag:跟进" type="button">跟进</button>
+              <button class="filter-pill" data-archive-filter="tag:灵感" type="button">灵感</button>
+              <button class="filter-pill" data-archive-filter="cat:finance" type="button">财经</button>
+              <button class="filter-pill" data-archive-filter="cat:ai" type="button">AI</button>
+              <button class="filter-pill" data-archive-filter="cat:society" type="button">社会</button>
+            </div>
+            <div class="subfilter-row archive-backup-row">
+              <span class="sync-stamp" id="archive-count-stamp">本地永久留档 · 更新不丢失</span>
+              <div class="archive-io-links">
+                <button id="btn-archive-export-json" class="text-action-btn" type="button">备份 JSON</button>
+                <span class="sep-dot">·</span>
+                <button id="btn-archive-import-json" class="text-action-btn" type="button">导入备份</button>
+                <input id="archive-import-input" type="file" accept=".json,application/json" class="hidden" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="news-list" class="card-list"></div>
+      </section>
+
+      <!-- VIEW 3: TWITTER -->
+      <section id="view-twitter" class="view" aria-label="推特雷达">
+        <div class="sticky-controls">
+          <div class="pill-group scrollable-pills" id="twitter-group-filters">
+            <button class="filter-pill active" data-tw-group="all" type="button">全部</button>
+            <button class="filter-pill" data-tw-group="trump" type="button">特朗普</button>
+            <button class="filter-pill" data-tw-group="musk" type="button">马斯克</button>
+            <button class="filter-pill" data-tw-group="ai" type="button">AI 主流博主</button>
+          </div>
+          <div class="account-strip" id="twitter-account-strip"></div>
+          <div class="subfilter-row">
+            <span class="sync-stamp" id="twitter-source-badge">每小时自动同步</span>
+            <span class="sync-stamp" id="twitter-sync-stamp">--</span>
+          </div>
+        </div>
+
+        <div id="twitter-list" class="card-list"></div>
+      </section>
+
+      <!-- VIEW 4: SETTINGS & STATUS -->
+      <section id="view-settings" class="view" aria-label="设置与同步状态">
+        <div class="settings-card">
+          <div class="settings-card-header">
+            <h3>安装到安卓手机桌面</h3>
+            <span class="pill-tag">PWA 轻应用</span>
+          </div>
+          <p class="settings-desc">
+            安装后将像原生 App 一样显示在桌面，无浏览器地址栏全屏运行，后续新增第 3、第 4 板块也无需重新安装 APK。
+          </p>
+          <button id="btn-install-settings" class="btn-full-primary hidden" type="button">
+            立即一键安装到桌面
+          </button>
+          <ol class="install-steps">
+            <li>在安卓手机上使用 <strong>Chrome / Edge</strong>（或系统自带浏览器）打开本工作台网址。</li>
+            <li>点击浏览器右上角 <strong>⋮ 菜单</strong>，选择 <strong>「添加到主屏幕」</strong> 或 <strong>「安装应用」</strong>。</li>
+            <li>确认后桌面即出现「情报工作台」图标，点击即可全屏启动。</li>
+          </ol>
+        </div>
+
+        <div class="settings-card">
+          <div class="settings-card-header">
+            <h3>自动更新与数据源状态</h3>
+            <span class="pill-tag pill-ok" id="status-overall">正常</span>
+          </div>
+          <div class="status-grid" id="status-details"></div>
+        </div>
+
+        <div class="settings-card">
+          <div class="settings-card-header">
+            <h3>阅读偏好</h3>
+          </div>
+          <label class="toggle-row">
+            <div>
+              <strong>默认展开英文原文</strong>
+              <span>查看翻译后的外媒新闻与推文时同时显示原文</span>
+            </div>
+            <input type="checkbox" id="toggle-show-orig" />
+          </label>
+          <label class="toggle-row">
+            <div>
+              <strong>深色护眼主题</strong>
+              <span>适合夜间与高频阅读情报信息</span>
+            </div>
+            <input type="checkbox" id="toggle-dark-mode" checked />
+          </label>
+          <div class="settings-actions">
+            <button id="btn-force-sync" class="btn-outline" type="button">清除缓存并强制拉取最新数据</button>
+          </div>
+        </div>
+
+        <div class="settings-card">
+          <div class="settings-card-header">
+            <h3>推特源升级提示（可选）</h3>
+          </div>
+          <p class="settings-desc">
+            当前默认采用免费免配置抓取与兜底方案。若希望在每小时拉取中获得更完整的 X 推文原文与点赞互动数据，可在 GitHub 仓库的 <code>Settings → Secrets</code> 中添加 <code>X_AUTH_TOKEN</code> 和 <code>X_CT0</code>（或自建 <code>RSSHUB_BASE_URL</code>），以及可选的 <code>LLM_API_KEY</code> 开启大模型精炼摘要。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation Bar (Native Android feel) -->
+    <nav class="bottom-nav" aria-label="主导航">
+      <button class="nav-item active" data-nav="home" type="button">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        </svg>
+        <span>工作台</span>
+      </button>
+      <button class="nav-item" data-nav="news" type="button">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/>
+          <path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/>
+        </svg>
+        <span>新闻</span>
+      </button>
+      <button class="nav-item" data-nav="twitter" type="button">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+        <span>推特</span>
+      </button>
+      <button class="nav-item" data-nav="settings" type="button">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+        </svg>
+        <span>设置</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Bottom Sheet Modal for Reserved Slots 3 & 4 -->
+  <div id="slot-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="slot-modal-title">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <h3 id="slot-modal-title">预留板块</h3>
+        <button id="slot-modal-close" class="icon-btn" type="button" aria-label="关闭">✕</button>
+      </div>
+      <p class="sheet-desc">
+        这个板块目前已为你预留好架构与入口位置。你可以先写个想法备注，后续告诉我就能直接接入数据并自动生效（无需重新安装 App）。
+      </p>
+      <div class="sheet-ideas">
+        <button class="idea-chip" data-idea="自选股与加密行情" type="button">📈 自选股 / 行情</button>
+        <button class="idea-chip" data-idea="AI 论文与 GitHub 趋势" type="button">🚀 GitHub / 论文</button>
+        <button class="idea-chip" data-idea="播客与 YouTube 纪要" type="button">🎙️ 播客 / 视频摘要</button>
+        <button class="idea-chip" data-idea="个人待办与日程提醒" type="button">✅ 待办 / 日程</button>
+      </div>
+      <label class="sheet-field">
+        <span>规划名称（仅保存在本机）</span>
+        <input id="slot-input-title" type="text" maxlength="16" placeholder="例如：自选行情" />
+      </label>
+      <label class="sheet-field">
+        <span>简短备注</span>
+        <input id="slot-input-desc" type="text" maxlength="32" placeholder="例如：美股、A股、BTC 实时看板" />
+      </label>
+      <div class="sheet-actions">
+        <button id="slot-btn-reset" class="btn-outline" type="button">恢复默认空位</button>
+        <button id="slot-btn-save" class="btn-sm-primary" type="button">保存规划</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Sheet Modal for News Archive Tag & Note -->
+  <div id="note-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="note-modal-title">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <h3 id="note-modal-title">标记与留档备注</h3>
+        <button id="note-modal-close" class="icon-btn" type="button" aria-label="关闭">✕</button>
+      </div>
+      <p id="note-modal-headline" class="note-preview-headline"></p>
+      <div class="sheet-field">
+        <span>选择标记标签</span>
+        <div class="sheet-ideas" id="note-tag-chips">
+          <button class="idea-chip tag-choice" data-note-tag="重点" type="button">★ 重点</button>
+          <button class="idea-chip tag-choice" data-note-tag="研判" type="button">📊 研判</button>
+          <button class="idea-chip tag-choice" data-note-tag="跟进" type="button">📌 跟进</button>
+          <button class="idea-chip tag-choice" data-note-tag="灵感" type="button">💡 灵感</button>
+          <button class="idea-chip tag-choice" data-note-tag="待复盘" type="button">🔁 待复盘</button>
+        </div>
+      </div>
+      <label class="sheet-field">
+        <span>个人备注（可选）</span>
+        <textarea id="note-input-text" rows="3" maxlength="240" placeholder="写下你的判断、线索或后续动作..."></textarea>
+      </label>
+      <div class="sheet-actions">
+        <button id="note-btn-remove" class="btn-outline btn-danger-outline" type="button">取消留档</button>
+        <button id="note-btn-save" class="btn-sm-primary" type="button">保存标记</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./js/app.js" type="module"></script>
+</body>
+</html>
