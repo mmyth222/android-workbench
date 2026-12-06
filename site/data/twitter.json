@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T08:54:07.193279+00:00",
-  "updatedAtCST": "2026-12-06 16:54",
+  "updatedAt": "2026-12-06T09:54:56.567151+00:00",
+  "updatedAtCST": "2026-12-06 17:54",
   "schedule": "每小时整点自动更新一次",
   "translationMode": "google_free",
   "totalCount": 45,
@@ -16,7 +16,7 @@
       "bio": "美国总统 / 政治与关税政策风向标",
       "accent": "#ef4444",
       "count": 4,
-      "fetchMethod": "cached_tweet"
+      "fetchMethod": "syndication"
     },
     {
       "handle": "elonmusk",
@@ -156,7 +156,7 @@
       "publishedAt": "2026-11-03T20:44:47+00:00",
       "publishedAtCST": "11-04 04:44",
       "likes": 0,
-      "retweets": 2826,
+      "retweets": 2827,
       "replies": 0,
       "media": [],
       "sourceType": "tweet",
@@ -218,9 +218,9 @@
       "url": "https://x.com/realDonaldTrump/status/2117697505270100335",
       "publishedAt": "2026-11-03T19:16:44+00:00",
       "publishedAtCST": "11-04 03:16",
-      "likes": 12638,
-      "retweets": 2372,
-      "replies": 18550,
+      "likes": 12650,
+      "retweets": 2377,
+      "replies": 18572,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -1133,7 +1133,8 @@
     "hasCookieAuth": false,
     "hasRsshub": false,
     "methodBreakdown": {
-      "cached_tweet": 45
+      "syndication": 4,
+      "cached_tweet": 41
     }
   }
 }
