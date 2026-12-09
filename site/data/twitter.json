@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T09:55:34.234018+00:00",
-  "updatedAtCST": "2026-12-09 17:55",
+  "updatedAt": "2026-12-09T11:42:57.845065+00:00",
+  "updatedAtCST": "2026-12-09 19:42",
   "schedule": "每小时整点自动更新一次",
   "translationMode": "google_free",
   "totalCount": 45,
@@ -16,7 +16,7 @@
       "bio": "美国总统 / 政治与关税政策风向标",
       "accent": "#ef4444",
       "count": 4,
-      "fetchMethod": "cached_tweet"
+      "fetchMethod": "syndication"
     },
     {
       "handle": "elonmusk",
@@ -27,7 +27,7 @@
       "bio": "Tesla / SpaceX / xAI / X",
       "accent": "#3b82f6",
       "count": 4,
-      "fetchMethod": "cached_tweet"
+      "fetchMethod": "syndication"
     },
     {
       "handle": "sama",
@@ -142,6 +142,27 @@
   ],
   "tweets": [
     {
+      "id": "elonmusk_2125797463047258119",
+      "handle": "elonmusk",
+      "name": "马斯克",
+      "displayName": "Elon Musk",
+      "group": "musk",
+      "groupLabel": "马斯克",
+      "accent": "#3b82f6",
+      "text": "美国的每个孩子都会收到两份 SpaceX 股票，一份来自公司，一份来自我个人",
+      "originalText": "Every child in America will receive two SpaceX shares, one from the company and one from me personally",
+      "translated": true,
+      "url": "https://x.com/elonmusk/status/2125797463047258119",
+      "publishedAt": "2026-11-26T03:43:05+00:00",
+      "publishedAtCST": "11-26 11:43",
+      "likes": 652118,
+      "retweets": 64540,
+      "replies": 50729,
+      "media": [],
+      "sourceType": "tweet",
+      "fetchMethod": "syndication"
+    },
+    {
       "id": "realdonaldtrump_2117719664008851609",
       "handle": "realDonaldTrump",
       "name": "特朗普",
@@ -177,7 +198,7 @@
       "publishedAt": "2026-11-03T20:44:45+00:00",
       "publishedAtCST": "11-04 04:44",
       "likes": 0,
-      "retweets": 5490,
+      "retweets": 5489,
       "replies": 0,
       "media": [],
       "sourceType": "tweet",
@@ -198,7 +219,7 @@
       "publishedAt": "2026-11-03T20:44:42+00:00",
       "publishedAtCST": "11-04 04:44",
       "likes": 0,
-      "retweets": 3779,
+      "retweets": 3778,
       "replies": 0,
       "media": [],
       "sourceType": "tweet",
@@ -218,30 +239,9 @@
       "url": "https://x.com/realDonaldTrump/status/2117697505270100335",
       "publishedAt": "2026-11-03T19:16:44+00:00",
       "publishedAtCST": "11-04 03:16",
-      "likes": 12928,
-      "retweets": 2422,
-      "replies": 19309,
-      "media": [],
-      "sourceType": "tweet",
-      "fetchMethod": "syndication"
-    },
-    {
-      "id": "elonmusk_2125797463047258119",
-      "handle": "elonmusk",
-      "name": "马斯克",
-      "displayName": "Elon Musk",
-      "group": "musk",
-      "groupLabel": "马斯克",
-      "accent": "#3b82f6",
-      "text": "美国的每个孩子都会收到两份 SpaceX 股票，一份来自公司，一份来自我个人",
-      "originalText": "Every child in America will receive two SpaceX shares, one from the company and one from me personally",
-      "translated": true,
-      "url": "https://x.com/elonmusk/status/2125797463047258119",
-      "publishedAt": "2026-11-26T03:43:05+00:00",
-      "publishedAtCST": "11-26 11:43",
-      "likes": 651157,
-      "retweets": 64466,
-      "replies": 50355,
+      "likes": 12948,
+      "retweets": 2421,
+      "replies": 19393,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -260,9 +260,9 @@
       "url": "https://x.com/elonmusk/status/1854026234339938528",
       "publishedAt": "2024-11-06T05:01:15+00:00",
       "publishedAtCST": "11-06 13:01",
-      "likes": 2456204,
-      "retweets": 189819,
-      "replies": 56376,
+      "likes": 2456129,
+      "retweets": 189925,
+      "replies": 56360,
       "media": [
         "https://pbs.twimg.com/media/GbrTB8GXEAYrk2N.jpg"
       ],
@@ -283,9 +283,9 @@
       "url": "https://x.com/elonmusk/status/1519480761749016577",
       "publishedAt": "2022-04-28T00:56:58+00:00",
       "publishedAtCST": "04-28 08:56",
-      "likes": 4163714,
-      "retweets": 572192,
-      "replies": 166829,
+      "likes": 4163515,
+      "retweets": 572173,
+      "replies": 166828,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -304,9 +304,9 @@
       "url": "https://x.com/elonmusk/status/1518623997054918657",
       "publishedAt": "2022-04-25T16:12:30+00:00",
       "publishedAtCST": "04-26 00:12",
-      "likes": 2816583,
-      "retweets": 310811,
-      "replies": 151911,
+      "likes": 2816484,
+      "retweets": 310798,
+      "replies": 151906,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -1129,7 +1129,8 @@
     "hasCookieAuth": false,
     "hasRsshub": false,
     "methodBreakdown": {
-      "cached_tweet": 45
+      "syndication": 8,
+      "cached_tweet": 37
     }
   }
 }
