@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T11:42:57.845065+00:00",
-  "updatedAtCST": "2026-12-09 19:42",
+  "updatedAt": "2026-12-09T13:36:14.330773+00:00",
+  "updatedAtCST": "2026-12-09 21:36",
   "schedule": "每小时整点自动更新一次",
   "translationMode": "google_free",
   "totalCount": 45,
@@ -16,7 +16,7 @@
       "bio": "美国总统 / 政治与关税政策风向标",
       "accent": "#ef4444",
       "count": 4,
-      "fetchMethod": "syndication"
+      "fetchMethod": "cached_tweet"
     },
     {
       "handle": "elonmusk",
@@ -27,7 +27,7 @@
       "bio": "Tesla / SpaceX / xAI / X",
       "accent": "#3b82f6",
       "count": 4,
-      "fetchMethod": "syndication"
+      "fetchMethod": "cached_tweet"
     },
     {
       "handle": "sama",
@@ -142,27 +142,6 @@
   ],
   "tweets": [
     {
-      "id": "elonmusk_2125797463047258119",
-      "handle": "elonmusk",
-      "name": "马斯克",
-      "displayName": "Elon Musk",
-      "group": "musk",
-      "groupLabel": "马斯克",
-      "accent": "#3b82f6",
-      "text": "美国的每个孩子都会收到两份 SpaceX 股票，一份来自公司，一份来自我个人",
-      "originalText": "Every child in America will receive two SpaceX shares, one from the company and one from me personally",
-      "translated": true,
-      "url": "https://x.com/elonmusk/status/2125797463047258119",
-      "publishedAt": "2026-11-26T03:43:05+00:00",
-      "publishedAtCST": "11-26 11:43",
-      "likes": 652118,
-      "retweets": 64540,
-      "replies": 50729,
-      "media": [],
-      "sourceType": "tweet",
-      "fetchMethod": "syndication"
-    },
-    {
       "id": "realdonaldtrump_2117719664008851609",
       "handle": "realDonaldTrump",
       "name": "特朗普",
@@ -242,6 +221,27 @@
       "likes": 12948,
       "retweets": 2421,
       "replies": 19393,
+      "media": [],
+      "sourceType": "tweet",
+      "fetchMethod": "syndication"
+    },
+    {
+      "id": "elonmusk_2125797463047258119",
+      "handle": "elonmusk",
+      "name": "马斯克",
+      "displayName": "Elon Musk",
+      "group": "musk",
+      "groupLabel": "马斯克",
+      "accent": "#3b82f6",
+      "text": "美国的每个孩子都会收到两份 SpaceX 股票，一份来自公司，一份来自我个人",
+      "originalText": "Every child in America will receive two SpaceX shares, one from the company and one from me personally",
+      "translated": true,
+      "url": "https://x.com/elonmusk/status/2125797463047258119",
+      "publishedAt": "2026-11-26T03:43:05+00:00",
+      "publishedAtCST": "11-26 11:43",
+      "likes": 652118,
+      "retweets": 64540,
+      "replies": 50729,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -1129,8 +1129,7 @@
     "hasCookieAuth": false,
     "hasRsshub": false,
     "methodBreakdown": {
-      "syndication": 8,
-      "cached_tweet": 37
+      "cached_tweet": 45
     }
   }
 }
