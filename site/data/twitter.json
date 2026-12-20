@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T21:47:59.078703+00:00",
-  "updatedAtCST": "2026-12-21 05:47",
+  "updatedAt": "2026-12-20T22:45:17.329912+00:00",
+  "updatedAtCST": "2026-12-21 06:45",
   "schedule": "每小时整点自动更新一次",
   "translationMode": "google_free",
   "totalCount": 45,
@@ -16,7 +16,7 @@
       "bio": "美国总统 / 政治与关税政策风向标",
       "accent": "#ef4444",
       "count": 4,
-      "fetchMethod": "cached_tweet"
+      "fetchMethod": "syndication"
     },
     {
       "handle": "elonmusk",
@@ -142,6 +142,48 @@
   ],
   "tweets": [
     {
+      "id": "realdonaldtrump_2134778629884354654",
+      "handle": "realDonaldTrump",
+      "name": "特朗普",
+      "displayName": "Donald J. Trump",
+      "group": "trump",
+      "groupLabel": "特朗普",
+      "accent": "#ef4444",
+      "text": "《詹姆斯·T·伍兹法案》：12 月，众议院和参议院一致通过了《詹姆斯·T·伍兹法案》。 2026 年 6 月，政府宣布支持这项修改联邦量刑法、针对在线犯罪网络和",
+      "originalText": "The James T. Woods Act: In December, the House of Representatives and the Senate both passed the James T. Woods Act unanimously. In June 2026, the Administration announced its support for this Legislation that revamps Federal Sentencing Laws, targets online criminal networks, and",
+      "translated": true,
+      "url": "https://x.com/realDonaldTrump/status/2134778629884354654",
+      "publishedAt": "2026-12-20T22:31:02+00:00",
+      "publishedAtCST": "12-21 06:31",
+      "likes": 1018,
+      "retweets": 235,
+      "replies": 133,
+      "media": [],
+      "sourceType": "tweet",
+      "fetchMethod": "syndication"
+    },
+    {
+      "id": "realdonaldtrump_2134778626931634644",
+      "handle": "realDonaldTrump",
+      "name": "特朗普",
+      "displayName": "Donald J. Trump",
+      "group": "trump",
+      "groupLabel": "特朗普",
+      "accent": "#ef4444",
+      "text": "虚假和完全腐败的新闻媒体拒绝报道，但过去几周是国会历史上最富有成效的立法会议之一。期待已久的法案、著名的两党改革以及代际政策的胜利，都已通过",
+      "originalText": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been",
+      "translated": true,
+      "url": "https://x.com/realDonaldTrump/status/2134778626931634644",
+      "publishedAt": "2026-12-20T22:31:01+00:00",
+      "publishedAtCST": "12-21 06:31",
+      "likes": 3544,
+      "retweets": 878,
+      "replies": 594,
+      "media": [],
+      "sourceType": "tweet",
+      "fetchMethod": "syndication"
+    },
+    {
       "id": "realdonaldtrump_2117719664008851609",
       "handle": "realDonaldTrump",
       "name": "特朗普",
@@ -156,7 +198,7 @@
       "publishedAt": "2026-11-03T20:44:47+00:00",
       "publishedAtCST": "11-04 04:44",
       "likes": 0,
-      "retweets": 2822,
+      "retweets": 2823,
       "replies": 0,
       "media": [],
       "sourceType": "tweet",
@@ -179,48 +221,6 @@
       "likes": 0,
       "retweets": 5480,
       "replies": 0,
-      "media": [],
-      "sourceType": "tweet",
-      "fetchMethod": "syndication"
-    },
-    {
-      "id": "realdonaldtrump_2117719643515412550",
-      "handle": "realDonaldTrump",
-      "name": "特朗普",
-      "displayName": "Donald J. Trump",
-      "group": "trump",
-      "groupLabel": "特朗普",
-      "accent": "#ef4444",
-      "text": "RT @realDonaldTrump：致伟大的亚利桑那州人民，出去为这些伟大的爱国者投票！他们得到了我的完全认可……",
-      "originalText": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ARIZONA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…",
-      "translated": true,
-      "url": "https://x.com/realDonaldTrump/status/2117719643515412550",
-      "publishedAt": "2026-11-03T20:44:42+00:00",
-      "publishedAtCST": "11-04 04:44",
-      "likes": 0,
-      "retweets": 3776,
-      "replies": 0,
-      "media": [],
-      "sourceType": "tweet",
-      "fetchMethod": "syndication"
-    },
-    {
-      "id": "realdonaldtrump_2117697505270100335",
-      "handle": "realDonaldTrump",
-      "name": "特朗普",
-      "displayName": "Donald J. Trump",
-      "group": "trump",
-      "groupLabel": "特朗普",
-      "accent": "#ef4444",
-      "text": "在这里找到您的选举日投票地点！",
-      "originalText": "FIND YOUR ELECTION DAY VOTING LOCATION HERE!",
-      "translated": true,
-      "url": "https://x.com/realDonaldTrump/status/2117697505270100335",
-      "publishedAt": "2026-11-03T19:16:44+00:00",
-      "publishedAtCST": "11-04 03:16",
-      "likes": 13939,
-      "retweets": 2566,
-      "replies": 22765,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -1131,7 +1131,8 @@
     "hasCookieAuth": false,
     "hasRsshub": false,
     "methodBreakdown": {
-      "cached_tweet": 45
+      "syndication": 4,
+      "cached_tweet": 41
     }
   }
 }
