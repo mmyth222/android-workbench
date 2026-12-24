@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T11:47:18.429628+00:00",
-  "updatedAtCST": "2026-12-24 19:47",
+  "updatedAt": "2026-12-24T12:55:23.517024+00:00",
+  "updatedAtCST": "2026-12-24 20:55",
   "schedule": "每小时整点自动更新一次",
   "translationMode": "google_free",
   "totalCount": 45,
@@ -16,7 +16,7 @@
       "bio": "美国总统 / 政治与关税政策风向标",
       "accent": "#ef4444",
       "count": 4,
-      "fetchMethod": "syndication"
+      "fetchMethod": "cached_tweet"
     },
     {
       "handle": "elonmusk",
@@ -27,7 +27,7 @@
       "bio": "Tesla / SpaceX / xAI / X",
       "accent": "#3b82f6",
       "count": 4,
-      "fetchMethod": "syndication"
+      "fetchMethod": "cached_tweet"
     },
     {
       "handle": "sama",
@@ -136,32 +136,11 @@
       "groupLabel": "AI 主流博主",
       "bio": "中文 AI 圈顶流译者与趋势观察者",
       "accent": "#f97316",
-      "count": 4,
+      "count": 2,
       "fetchMethod": "cached_tweet"
     }
   ],
   "tweets": [
-    {
-      "id": "elonmusk_2135465970013499459",
-      "handle": "elonmusk",
-      "name": "马斯克",
-      "displayName": "Elon Musk",
-      "group": "musk",
-      "groupLabel": "马斯克",
-      "accent": "#3b82f6",
-      "text": "今天是历史上第一次完整回收轨道火箭！！\n\n飞船和助推器均状况良好，将进行重焊。可重复使用性是实现多行星生命所需的根本性突破，事实上，出于实际目的，",
-      "originalText": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,",
-      "translated": true,
-      "url": "https://x.com/elonmusk/status/2135465970013499459",
-      "publishedAt": "2026-12-22T20:02:16+00:00",
-      "publishedAtCST": "12-23 04:02",
-      "likes": 306133,
-      "retweets": 36020,
-      "replies": 13683,
-      "media": [],
-      "sourceType": "tweet",
-      "fetchMethod": "syndication"
-    },
     {
       "id": "realdonaldtrump_2134778629884354654",
       "handle": "realDonaldTrump",
@@ -242,6 +221,27 @@
       "likes": 0,
       "retweets": 5476,
       "replies": 0,
+      "media": [],
+      "sourceType": "tweet",
+      "fetchMethod": "syndication"
+    },
+    {
+      "id": "elonmusk_2135465970013499459",
+      "handle": "elonmusk",
+      "name": "马斯克",
+      "displayName": "Elon Musk",
+      "group": "musk",
+      "groupLabel": "马斯克",
+      "accent": "#3b82f6",
+      "text": "今天是历史上第一次完整回收轨道火箭！！\n\n飞船和助推器均状况良好，将进行重焊。可重复使用性是实现多行星生命所需的根本性突破，事实上，出于实际目的，",
+      "originalText": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,",
+      "translated": true,
+      "url": "https://x.com/elonmusk/status/2135465970013499459",
+      "publishedAt": "2026-12-22T20:02:16+00:00",
+      "publishedAtCST": "12-23 04:02",
+      "likes": 306133,
+      "retweets": 36020,
+      "replies": 13683,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -1134,8 +1134,7 @@
     "hasCookieAuth": false,
     "hasRsshub": false,
     "methodBreakdown": {
-      "syndication": 8,
-      "cached_tweet": 39
+      "cached_tweet": 45
     }
   }
 }
