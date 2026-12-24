@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T10:53:46.243085+00:00",
-  "updatedAtCST": "2026-12-24 18:53",
+  "updatedAt": "2026-12-24T11:47:18.429628+00:00",
+  "updatedAtCST": "2026-12-24 19:47",
   "schedule": "每小时整点自动更新一次",
   "translationMode": "google_free",
   "totalCount": 45,
@@ -16,7 +16,7 @@
       "bio": "美国总统 / 政治与关税政策风向标",
       "accent": "#ef4444",
       "count": 4,
-      "fetchMethod": "cached_tweet"
+      "fetchMethod": "syndication"
     },
     {
       "handle": "elonmusk",
@@ -26,8 +26,8 @@
       "groupLabel": "马斯克",
       "bio": "Tesla / SpaceX / xAI / X",
       "accent": "#3b82f6",
-      "count": 2,
-      "fetchMethod": "cached_tweet"
+      "count": 4,
+      "fetchMethod": "syndication"
     },
     {
       "handle": "sama",
@@ -142,6 +142,27 @@
   ],
   "tweets": [
     {
+      "id": "elonmusk_2135465970013499459",
+      "handle": "elonmusk",
+      "name": "马斯克",
+      "displayName": "Elon Musk",
+      "group": "musk",
+      "groupLabel": "马斯克",
+      "accent": "#3b82f6",
+      "text": "今天是历史上第一次完整回收轨道火箭！！\n\n飞船和助推器均状况良好，将进行重焊。可重复使用性是实现多行星生命所需的根本性突破，事实上，出于实际目的，",
+      "originalText": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,",
+      "translated": true,
+      "url": "https://x.com/elonmusk/status/2135465970013499459",
+      "publishedAt": "2026-12-22T20:02:16+00:00",
+      "publishedAtCST": "12-23 04:02",
+      "likes": 306133,
+      "retweets": 36020,
+      "replies": 13683,
+      "media": [],
+      "sourceType": "tweet",
+      "fetchMethod": "syndication"
+    },
+    {
       "id": "realdonaldtrump_2134778629884354654",
       "handle": "realDonaldTrump",
       "name": "特朗普",
@@ -155,9 +176,9 @@
       "url": "https://x.com/realDonaldTrump/status/2134778629884354654",
       "publishedAt": "2026-12-20T22:31:02+00:00",
       "publishedAtCST": "12-21 06:31",
-      "likes": 10999,
-      "retweets": 2358,
-      "replies": 970,
+      "likes": 11014,
+      "retweets": 2361,
+      "replies": 981,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -176,9 +197,9 @@
       "url": "https://x.com/realDonaldTrump/status/2134778626931634644",
       "publishedAt": "2026-12-20T22:31:01+00:00",
       "publishedAtCST": "12-21 06:31",
-      "likes": 50572,
-      "retweets": 9950,
-      "replies": 7683,
+      "likes": 50611,
+      "retweets": 9951,
+      "replies": 7722,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -219,29 +240,8 @@
       "publishedAt": "2026-11-03T20:44:45+00:00",
       "publishedAtCST": "11-04 04:44",
       "likes": 0,
-      "retweets": 5478,
+      "retweets": 5476,
       "replies": 0,
-      "media": [],
-      "sourceType": "tweet",
-      "fetchMethod": "syndication"
-    },
-    {
-      "id": "elonmusk_2135465970013499459",
-      "handle": "elonmusk",
-      "name": "马斯克",
-      "displayName": "Elon Musk",
-      "group": "musk",
-      "groupLabel": "马斯克",
-      "accent": "#3b82f6",
-      "text": "今天是历史上第一次完整回收轨道火箭！！\n\n飞船和助推器均状况良好，将进行重焊。可重复使用性是实现多行星生命所需的根本性突破，事实上，出于实际目的，",
-      "originalText": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,",
-      "translated": true,
-      "url": "https://x.com/elonmusk/status/2135465970013499459",
-      "publishedAt": "2026-12-22T20:02:16+00:00",
-      "publishedAtCST": "12-23 04:02",
-      "likes": 302228,
-      "retweets": 35598,
-      "replies": 13444,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -260,12 +260,54 @@
       "url": "https://x.com/elonmusk/status/1854026234339938528",
       "publishedAt": "2024-11-06T05:01:15+00:00",
       "publishedAtCST": "11-06 13:01",
-      "likes": 2453082,
-      "retweets": 189651,
-      "replies": 55921,
+      "likes": 2453061,
+      "retweets": 189640,
+      "replies": 55919,
       "media": [
         "https://pbs.twimg.com/media/GbrTB8GXEAYrk2N.jpg"
       ],
+      "sourceType": "tweet",
+      "fetchMethod": "syndication"
+    },
+    {
+      "id": "elonmusk_1519480761749016577",
+      "handle": "elonmusk",
+      "name": "马斯克",
+      "displayName": "Elon Musk",
+      "group": "musk",
+      "groupLabel": "马斯克",
+      "accent": "#3b82f6",
+      "text": "接下来我要买可口可乐来把可卡因放回去",
+      "originalText": "Next I’m buying Coca-Cola to put the cocaine back in",
+      "translated": true,
+      "url": "https://x.com/elonmusk/status/1519480761749016577",
+      "publishedAt": "2022-04-28T00:56:58+00:00",
+      "publishedAtCST": "04-28 08:56",
+      "likes": 4160261,
+      "retweets": 571564,
+      "replies": 166688,
+      "media": [],
+      "sourceType": "tweet",
+      "fetchMethod": "syndication"
+    },
+    {
+      "id": "elonmusk_1518623997054918657",
+      "handle": "elonmusk",
+      "name": "马斯克",
+      "displayName": "Elon Musk",
+      "group": "musk",
+      "groupLabel": "马斯克",
+      "accent": "#3b82f6",
+      "text": "我希望即使是对我最严厉的批评者也能留在 Twitter 上，因为这就是言论自由的意义",
+      "originalText": "I hope that even my worst critics remain on Twitter, because that is what free speech means",
+      "translated": true,
+      "url": "https://x.com/elonmusk/status/1518623997054918657",
+      "publishedAt": "2022-04-25T16:12:30+00:00",
+      "publishedAtCST": "04-26 00:12",
+      "likes": 2814483,
+      "retweets": 310566,
+      "replies": 151782,
+      "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
     },
@@ -1086,60 +1128,14 @@
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
-    },
-    {
-      "id": "dotey_1891352792029176095",
-      "handle": "dotey",
-      "name": "宝玉",
-      "displayName": "宝玉 (@dotey)",
-      "group": "ai",
-      "groupLabel": "AI 主流博主",
-      "accent": "#f97316",
-      "text": "Deepseek体制内办公速通",
-      "originalText": "",
-      "translated": false,
-      "url": "https://x.com/dotey/status/1891352792029176095",
-      "publishedAt": "2025-02-17T05:03:39+00:00",
-      "publishedAtCST": "02-17 13:03",
-      "likes": 3989,
-      "retweets": 687,
-      "replies": 44,
-      "media": [
-        "https://pbs.twimg.com/media/Gj9vFLbWQAAc_uv.jpg",
-        "https://pbs.twimg.com/media/Gj9vH99WwAA6J6U.jpg"
-      ],
-      "sourceType": "tweet",
-      "fetchMethod": "syndication"
-    },
-    {
-      "id": "dotey_1871678080395395390",
-      "handle": "dotey",
-      "name": "宝玉",
-      "displayName": "宝玉 (@dotey)",
-      "group": "ai",
-      "groupLabel": "AI 主流博主",
-      "accent": "#f97316",
-      "text": "一图看懂互联网黑话",
-      "originalText": "",
-      "translated": false,
-      "url": "https://x.com/dotey/status/1871678080395395390",
-      "publishedAt": "2024-12-24T22:03:23+00:00",
-      "publishedAtCST": "12-25 06:03",
-      "likes": 3724,
-      "retweets": 513,
-      "replies": 60,
-      "media": [
-        "https://pbs.twimg.com/media/GfmJSOqW8AA4HXq.jpg"
-      ],
-      "sourceType": "tweet",
-      "fetchMethod": "syndication"
     }
   ],
   "meta": {
     "hasCookieAuth": false,
     "hasRsshub": false,
     "methodBreakdown": {
-      "cached_tweet": 45
+      "syndication": 8,
+      "cached_tweet": 39
     }
   }
 }
