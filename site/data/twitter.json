@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T14:51:38.204985+00:00",
-  "updatedAtCST": "2026-12-24 22:51",
+  "updatedAt": "2026-12-24T15:48:49.472835+00:00",
+  "updatedAtCST": "2026-12-24 23:48",
   "schedule": "每小时整点自动更新一次",
   "translationMode": "google_free",
   "totalCount": 45,
@@ -16,7 +16,7 @@
       "bio": "美国总统 / 政治与关税政策风向标",
       "accent": "#ef4444",
       "count": 4,
-      "fetchMethod": "syndication"
+      "fetchMethod": "cached_tweet"
     },
     {
       "handle": "elonmusk",
@@ -1134,8 +1134,7 @@
     "hasCookieAuth": false,
     "hasRsshub": false,
     "methodBreakdown": {
-      "syndication": 4,
-      "cached_tweet": 41
+      "cached_tweet": 45
     }
   }
 }
