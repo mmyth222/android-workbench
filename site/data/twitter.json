@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T13:59:32.416356+00:00",
-  "updatedAtCST": "2026-12-24 21:59",
+  "updatedAt": "2026-12-24T14:51:38.204985+00:00",
+  "updatedAtCST": "2026-12-24 22:51",
   "schedule": "每小时整点自动更新一次",
   "translationMode": "google_free",
   "totalCount": 45,
@@ -16,7 +16,7 @@
       "bio": "美国总统 / 政治与关税政策风向标",
       "accent": "#ef4444",
       "count": 4,
-      "fetchMethod": "cached_tweet"
+      "fetchMethod": "syndication"
     },
     {
       "handle": "elonmusk",
@@ -155,9 +155,9 @@
       "url": "https://x.com/realDonaldTrump/status/2134778629884354654",
       "publishedAt": "2026-12-20T22:31:02+00:00",
       "publishedAtCST": "12-21 06:31",
-      "likes": 11014,
-      "retweets": 2361,
-      "replies": 981,
+      "likes": 11031,
+      "retweets": 2364,
+      "replies": 994,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -176,9 +176,9 @@
       "url": "https://x.com/realDonaldTrump/status/2134778626931634644",
       "publishedAt": "2026-12-20T22:31:01+00:00",
       "publishedAtCST": "12-21 06:31",
-      "likes": 50611,
-      "retweets": 9951,
-      "replies": 7722,
+      "likes": 50645,
+      "retweets": 9961,
+      "replies": 7764,
       "media": [],
       "sourceType": "tweet",
       "fetchMethod": "syndication"
@@ -191,7 +191,7 @@
       "group": "trump",
       "groupLabel": "特朗普",
       "accent": "#ef4444",
-      "text": "RT @realDonaldTrump：致伟大的阿拉巴马州人民，走出去为这些伟大的爱国者投票！他们得到了我的完全认可……",
+      "text": "RT @realDonaldTrump：致伟大的阿拉巴马州人民，出去为这些伟大的爱国者投票！他们得到了我的完全认可……",
       "originalText": "RT @realDonaldTrump: TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE for these Great Patriots! They have my Complete and Total Endorsement…",
       "translated": true,
       "url": "https://x.com/realDonaldTrump/status/2117719664008851609",
@@ -1134,7 +1134,8 @@
     "hasCookieAuth": false,
     "hasRsshub": false,
     "methodBreakdown": {
-      "cached_tweet": 45
+      "syndication": 4,
+      "cached_tweet": 41
     }
   }
 }
